@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jbridgegate.com/sitemap.xml
+Sitemap: https://www.jbridgegate.com/sitemap.xml
